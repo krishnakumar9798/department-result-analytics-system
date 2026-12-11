@@ -1,0 +1,11 @@
+roll_no,student_name,batch,semester,course_code,course_name,credits,internal_marks,external_marks
+CS2505,Ananya Roy,2025-2027,1,CS101,Data Structures,4,27,64
+CS2506,Vikram Singh,2025-2027,1,CS101,Data Structures,4,21,49
+CS2507,Neha Kumari,2025-2027,1,CS101,Data Structures,4,14,22
+CS2505,Ananya Roy,2025-2027,1,CS102,Database Systems,4,28,66
+CS2506,Vikram Singh,2025-2027,1,CS102,Database Systems,4,23,55
+CS2507,Neha Kumari,2025-2027,1,CS102,Database Systems,4,19,41
+CS2508,Aditya Raj,2025-2027,2,CS201,Operating Systems,4,25,61
+CS2509,Pooja Kumari,2025-2027,2,CS201,Operating Systems,4,29,67
+CS2508,Aditya Raj,2025-2027,2,CS202,Computer Networks,4,22,52
+CS2509,Pooja Kumari,2025-2027,2,CS202,Computer Networks,4,12,24
